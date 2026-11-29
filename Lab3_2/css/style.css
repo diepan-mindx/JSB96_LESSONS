@@ -20,6 +20,9 @@ nav {
     rgba(0, 0, 0, 0.09) 0px 8px 4px,
     rgba(0, 0, 0, 0.09) 0px 16px 8px,
     rgba(0, 0, 0, 0.09) 0px 32px 16px;
+
+    position: sticky;
+    top: 0;
 }
 
 .logo {
@@ -66,3 +69,16 @@ footer {
     background: gray;
 }
 
+#scrollup {
+    position: fixed;
+    z-index: 100;
+    border: none;
+    outline: none;
+    padding: 12px 20px;
+    border-radius: 10px;
+    background: purple;
+    color: white;
+    font-weight: bolder;
+    right: 10px;
+    bottom: 10px;
+}
